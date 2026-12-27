@@ -39,4 +39,23 @@ footer {
     background-color: #DB98E7;
 }
 
+.link-nav{
+    margin-right: 30px;
+    text-decoration: none;
+    border: 2px solid #9303A7;
+    color: black;
+    border-radius: 15px;
+    padding: 7px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+.link-nav:hover {
+    background-color: #C561D3;
+    color: #60016D;
+}
+
+
 
